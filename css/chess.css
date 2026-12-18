@@ -1,0 +1,248 @@
+/* =========================================================
+   chess.css: custom stylesheet written from scratch
+   for Haden Cleverly's chess page (no Bootstrap)
+   ========================================================= */
+
+/* 1. Page background, base font family and font color */
+body {
+  margin: 0;
+  background-color: #faf7ed;               /* cream page background */
+  font-family: Georgia, "Times New Roman", serif;
+  color: #203040;                          /* deep blue-gray text */
+  line-height: 1.65;
+}
+
+/* 2. Top navigation bar (fixed position) */
+.top-nav {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  padding: 0.75rem 2rem;
+  background-color: #17324d;
+  font-family: "Trebuchet MS", Arial, sans-serif;
+}
+
+.top-nav .brand {
+  color: #f3e9d2;
+  font-weight: bold;
+  font-size: 1.15rem;
+  text-decoration: none;
+}
+
+.top-nav ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+  margin: 0;
+  padding: 0;
+}
+
+.top-nav a {
+  color: #f3e9d2;
+  text-decoration: none;
+}
+
+.top-nav a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+/* 3. Hero banner with a checkerboard background pattern */
+.hero {
+  text-align: center;
+  padding: 4rem 1.5rem 3rem;
+  color: #fdf8ef;
+  background-color: #315f8c;
+  background-image:
+    linear-gradient(45deg, rgba(0,0,0,0.12) 25%, transparent 25%, transparent 75%, rgba(0,0,0,0.12) 75%),
+    linear-gradient(45deg, rgba(0,0,0,0.12) 25%, transparent 25%, transparent 75%, rgba(0,0,0,0.12) 75%);
+  background-size: 60px 60px;
+  background-position: 0 0, 30px 30px;
+}
+
+.hero h1 {
+  margin: 0 0 0.5rem;
+  font-size: 3rem;
+  letter-spacing: 1px;
+}
+
+.hero p {
+  margin: 0 auto;
+  max-width: 640px;
+  font-size: 1.2rem;
+  color: #f3e9d2;
+}
+
+/* 4. Main content wrapper: centered column */
+.wrapper {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem 3rem;
+}
+
+/* 5. Content cards */
+.card {
+  background-color: #ffffff;
+  border: 1px solid #d7d4c8;
+  border-left: 6px solid #5277a3;
+  border-radius: 10px;
+  padding: 1.75rem 2rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 4px 14px rgba(23, 50, 77, 0.08);
+}
+
+/* 6. Headings */
+h2 {
+  margin-top: 0;
+  font-family: "Trebuchet MS", Arial, sans-serif;
+  color: #315f8c;
+  font-size: 1.8rem;
+}
+
+h3 {
+  font-family: "Trebuchet MS", Arial, sans-serif;
+  color: #5277a3;
+}
+
+/* 7. Two-column layout using flexbox (div positioning) */
+.two-col {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.two-col .text {
+  flex: 1 1 340px;
+}
+
+.two-col .figure {
+  flex: 0 1 320px;
+  text-align: center;
+}
+
+/* 8. Images */
+.figure img,
+.full-img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
+}
+
+.caption {
+  font-size: 0.9rem;
+  font-style: italic;
+  color: #5d6c79;
+  margin-top: 0.5rem;
+}
+
+/* 9. Table of contents box (on-page anchors) */
+.toc {
+  background-color: #f7f2e6;
+  border: 2px dashed #5277a3;
+  border-radius: 10px;
+  padding: 1rem 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.toc a {
+  color: #315f8c;
+  font-weight: bold;
+}
+
+/* 10. Lists: ordered list with nested unordered lists */
+ol.moves > li {
+  margin-bottom: 0.75rem;
+  font-weight: bold;
+  color: #315f8c;
+}
+
+ol.moves ul {
+  font-weight: normal;
+  color: #203040;
+  list-style-type: square;
+  margin-top: 0.25rem;
+}
+
+/* 11. Responsive video and Tableau containers */
+.video-box {
+  position: relative;
+  width: 100%;
+  padding-top: 56.25%;          /* 16:9 aspect ratio */
+}
+
+.video-box iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  border-radius: 8px;
+}
+
+.tableau-box iframe {
+  width: 100%;
+  height: 820px;
+  border: 1px solid #d7d4c8;
+  border-radius: 8px;
+}
+
+/* 12. Call-to-action buttons */
+.button {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  background-color: #315f8c;
+  color: #ffffff;
+  font-family: "Trebuchet MS", Arial, sans-serif;
+  font-weight: bold;
+  text-decoration: none;
+  margin: 0.25rem 0.5rem 0.25rem 0;
+}
+
+.button:hover {
+  background-color: #17324d;
+}
+
+.button.light {
+  background-color: #f3e9d2;
+  color: #203040;
+}
+
+.button.light:hover {
+  background-color: #e7dbc0;
+}
+
+/* 13. Links inside text */
+.card a:not(.button) {
+  color: #315f8c;
+}
+
+/* 14. Footer */
+footer {
+  text-align: center;
+  padding: 1.5rem;
+  background-color: #17324d;
+  color: #f3e9d2;
+  font-family: "Trebuchet MS", Arial, sans-serif;
+  font-size: 0.95rem;
+}
+
+footer a {
+  color: #f3e9d2;
+}
+
+/* 15. Small screens */
+@media (max-width: 600px) {
+  .hero h1 { font-size: 2.2rem; }
+  .card { padding: 1.25rem; }
+  .tableau-box iframe { height: 600px; }
+}
