@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Haden's Chess Corner</title>
+  <link rel="stylesheet" href="css/chess.css">
+</head>
+<body id="top">
+
+  <!-- Navigation bar -->
+  <div class="top-nav">
+    <a class="brand" href="#top">&#9822; Haden's Chess Corner</a>
+    <ul>
+      <li><a href="index.html">Résumé (Home)</a></li>
+      <li><a href="#pieces">The Pieces</a></li>
+      <li><a href="#video">Video</a></li>
+      <li><a href="#data">Data</a></li>
+      <li><a href="minichess.html">Play Minichess</a></li>
+    </ul>
+  </div>
+
+  <!-- Hero banner -->
+  <div class="hero">
+    <h1>Why I Love Chess</h1>
+    <p>Sixty-four squares, thirty-two pieces, and endless ways to outthink your opponent.</p>
+  </div>
+
+  <div class="wrapper">
+
+    <!-- Table of contents with on-page anchors -->
+    <div class="toc">
+      <strong>Jump to a section:</strong>
+      <a href="#about">About</a> ·
+      <a href="#pieces">How the Pieces Move</a> ·
+      <a href="#video">Learn in 10 Minutes</a> ·
+      <a href="#data">Chess by the Numbers</a> ·
+      <a href="#minichess">Play Minichess</a>
+    </div>
+
+    <!-- About section -->
+    <div class="card" id="about">
+      <div class="two-col">
+        <div class="text">
+          <h2>About the Game</h2>
+          <p>Chess is one of the oldest strategy games in the world, and it's one of my favorite ways to spend a free evening. What I love most is that luck has nothing to do with it: every win comes from planning ahead, spotting patterns, and staying patient when the position gets complicated.</p>
+          <p>Chess has also made me a better student and worker. It trains you to think a few moves ahead, weigh trade-offs, and learn from your mistakes, which are the same skills that matter in business.</p>
+        </div>
+        <div class="figure">
+          <img src="images/standard-board.png" alt="A chessboard in the standard starting position">
+          <div class="caption">The standard starting position</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Pieces section with an ordered list containing unordered lists -->
+    <div class="card" id="pieces">
+      <h2>How the Pieces Move</h2>
+      <img class="full-img" src="images/chess-pieces.png" alt="The six chess pieces: king, queen, rook, bishop, knight and pawn">
+      <p>Every piece has its own way of moving. Here they are, from most important to least valuable:</p>
+      <ol class="moves">
+        <li>King
+          <ul>
+            <li>Moves one square in any direction</li>
+            <li>The whole game is about protecting him: checkmate ends the game</li>
+          </ul>
+        </li>
+        <li>Queen
+          <ul>
+            <li>Moves any number of squares in a straight line or diagonal</li>
+            <li>The most powerful piece on the board (worth about 9 pawns)</li>
+          </ul>
+        </li>
+        <li>Rook
+          <ul>
+            <li>Moves any number of squares horizontally or vertically</li>
+            <li>Can team up with the king to castle</li>
+          </ul>
+        </li>
+        <li>Bishop
+          <ul>
+            <li>Moves any number of squares diagonally</li>
+            <li>Always stays on the same color square it starts on</li>
+          </ul>
+        </li>
+        <li>Knight
+          <ul>
+            <li>Moves in an "L" shape: two squares one way, then one square sideways</li>
+            <li>The only piece that can jump over other pieces</li>
+          </ul>
+        </li>
+        <li>Pawn
+          <ul>
+            <li>Moves forward one square (or two on its first move)</li>
+            <li>Captures diagonally and can promote when it reaches the last row</li>
+          </ul>
+        </li>
+      </ol>
+      <p><a href="#top">&#8593; Back to top</a></p>
+    </div>
+
+    <!-- YouTube video section -->
+    <div class="card" id="video">
+      <h2>Learn Chess in 10 Minutes</h2>
+      <p>New to the game? This quick video from ChessNetwork covers all the rules you need to start playing.</p>
+      <div class="video-box">
+        <iframe src="https://www.youtube.com/embed/SM2fcenx7KU" title="Learn How to Play Chess in 10 Minutes" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
+    </div>
+
+    <!-- Tableau section -->
+    <div class="card" id="data">
+      <h2>Chess by the Numbers</h2>
+      <p>This interactive Tableau dashboard, <em>The Psychology Behind Chess</em>, looks at how online chess games end, how mistakes change across time formats, and how players spread across Elo ratings. Hover over the charts to explore the data.</p>
+      <div class="tableau-box">
+        <iframe src="https://public.tableau.com/views/Project_Chess41/Dashboard11?:showVizHome=no&amp;:embed=true&amp;:display_count=no&amp;:toolbar=yes" title="The Psychology Behind Chess: interactive Tableau dashboard" allowfullscreen></iframe>
+      </div>
+      <p class="caption">Dashboard by Lynn Hajj and team, published on <a href="https://public.tableau.com/app/profile/lynn.hajj/viz/Project_Chess41/Dashboard11" target="_blank" rel="noopener">Tableau Public</a>.</p>
+    </div>
+
+    <!-- Minichess app section -->
+    <div class="card" id="minichess">
+      <div class="two-col">
+        <div class="text">
+          <h2>Play Minichess</h2>
+          <p>Short on time? I built a web app, with help from AI, for <strong>Gardner Minichess</strong>: a real chess variant played on a 5×5 board where each side has only one of every piece (one rook, one knight, one bishop, one queen, and one king) plus five pawns.</p>
+          <p>Games are fast, tactical, and great for practicing checkmates. Play a friend on the same screen or challenge the computer.</p>
+          <a class="button" href="minichess.html">&#9822; Play Minichess</a>
+          <a class="button light" href="index.html">Back to my résumé</a>
+        </div>
+        <div class="figure">
+          <img src="images/minichess-board.png" alt="A 5 by 5 Gardner minichess board in its starting position">
+          <div class="caption">Gardner Minichess starting position</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <footer>
+    &copy; 2026 Haden Cleverly · <a href="index.html">Home / Résumé</a> · <a href="#top">Back to top</a>
+  </footer>
+
+</body>
+</html>
